@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "zmanim": {
+      "url": "https://api.zmanim.site/mcp"
+    }
+  }
+}

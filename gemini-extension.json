@@ -1,0 +1,10 @@
+{
+  "name": "zmanim",
+  "version": "1.4.0",
+  "description": "Jewish prayer times, Shabbat times and the Hebrew calendar for Israel and ~17,000 cities (zmanim.site).",
+  "mcpServers": {
+    "zmanim": {
+      "httpUrl": "https://api.zmanim.site/mcp"
+    }
+  }
+}
