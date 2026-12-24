@@ -50,10 +50,16 @@ or `gemini mcp add --transport http zmanim https://api.zmanim.site/mcp`
 { "servers": { "zmanim": { "type": "http", "url": "https://api.zmanim.site/mcp" } } }
 ```
 
-**Cursor / LM Studio / JetBrains / Cline** (`mcp.json`):
+**Cursor / LM Studio / JetBrains** (`mcp.json`):
 ```json
 { "mcpServers": { "zmanim": { "url": "https://api.zmanim.site/mcp" } } }
 ```
+
+**Cline** (`cline_mcp_settings.json` — the `type` is required; without it Cline falls back to the old SSE transport, which this server does not serve):
+```json
+{ "mcpServers": { "zmanim": { "type": "streamableHttp", "url": "https://api.zmanim.site/mcp" } } }
+```
+or from the Cline CLI: `cline mcp add zmanim https://api.zmanim.site/mcp --transport http`
 
 **Windsurf:**
 ```json
